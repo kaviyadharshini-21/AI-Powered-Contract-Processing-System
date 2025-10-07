@@ -1,0 +1,223 @@
+{
+  "file_path": "D:\\myself\\optisol\\data\\SampleContract.pdf",
+  "timestamp": "2025-10-07T16:02:34.471601",
+  "steps_completed": [
+    "PDF Loading",
+    "Entity Extraction",
+    "Clause Analysis",
+    "Risk Assessment",
+    "Summary Generation"
+  ],
+  "errors": [],
+  "total_chunks": 3,
+  "entities": {
+    "parties": [
+      "name='NGO/UN agency' role='First Party'",
+      "name='Company/agent' role='Second Party'",
+      "name='[NGO/UN agency]' role='First Party'",
+      "name='[company/agent]' role='Second Party'",
+      "name='Aid Agencies' role='Customer'",
+      "name='Financial Service Provider (MSB)' role='Supplier'"
+    ],
+    "dates": [
+      "type='Effective Date' date='(Date)'",
+      "type='Due Date' date='at least 7 days before the due date of payment'",
+      "type='Due Date' date='1 day before the due date of disbursement'"
+    ],
+    "financial_details": [
+      "amount='0.6%' currency='USD' payment_terms='commission for Sarmada'",
+      "amount='1.0%' currency='USD' payment_terms='commission for unspecified area'",
+      "amount='2.5%' currency='USD' payment_terms='commission for unspecified area'"
+    ],
+    "obligations": [
+      "description='Apply the highest reasonable standard of diligence to ensure that the money transferred under this agreement is not transferred to any individual or entity listed as a Designated Terrorist' due_date=None",
+      "description='Coordinate what public statements / agree comms strategy will be made regarding the transfers that involve beneficiaries' due_date=None",
+      "description='Inform the second party of the amount of money to be transferred to Syria at least 7 days before the due date of payment so that they can arrange the necessary liquidity' due_date='at least 7 days before the due date of payment'",
+      "description='Inform the second party of the specific locations where the money is required, within a 6km radius of the most distantly located recipients, so that they can position agents within safe reach of the intended recipient' due_date=None",
+      "description='Provide the second party with the full list of recipients 1 day before the due date of disbursement' due_date='1 day before the due date of disbursement'",
+      "description='In a hawala transaction where no physical cash provided to the second party is taken cross-border, reimburse the same amount plus the agreed commission charge by bank transfer within no more than 3 days after the distribution' due_date=None",
+      "description='Ensure bank notes are legal tender and undamaged. Invalid or damaged notes of all types of currencies will be changed with newer ones' due_date=None",
+      "description='Pre-agree the maximum liability allowable that can be covered by bank guarantee or private bond' due_date=None",
+      "description='Provide first party’s representatives with Syrian Pounds (SYP), Turkish Liras (TL) or US Dollars (USD), as appropriate, within an agreed schedule per distribution area' due_date=None",
+      "description='Use an exchange rate equal to or more competitive than the Money Changers in the black currency exchange market' due_date=None",
+      "description='Include all overheads, including any taxes incurred as a result of this agreement, as part of the commission for each area' due_date=None",
+      "description='Transfer the exact amount of money to the people listed within an agreed schedule per distribution area' due_date=None",
+      "description='Inform the first party about any problem which may cause delay in the cash being delivered beyond the agreed distribution period' due_date=None",
+      "description='In the case of cash being provided late, the exchange rate offered will be revised again' due_date=None",
+      "description='Provide necessary personnel, security, logistics, and communication arrangements during transit and disbursement of cash' due_date=None",
+      "description='Issue a 3-copy receipt of the delivered amount to the recipient at the time of receiving the due amount' due_date=None",
+      "description='Provide a full account of payments made together with photographs of the receipts and ID cards' due_date=None",
+      "description='Provide bank notes that are legal tender and undamaged' due_date=None",
+      "description='Provide a bank guarantee or personal bond equivalent to the maximum cash payment released as cash security' due_date=None",
+      "description=\"Assessing the maturity of the business and its owners' experience\" due_date=None",
+      "description='Evaluating the locations and markets served by the MSB' due_date=None",
+      "description='Understanding ownership and control structures' due_date=None"
+    ]
+  },
+  "clause_analysis": {
+    "clauses": [
+      {
+        "clause_text": "ARTICLE 1. Objective of the Agreement",
+        "classification": "Standard",
+        "risk_flag": false,
+        "explanation": "This clause outlines the objective of the agreement, which is a standard provision in contracts."
+      },
+      {
+        "clause_text": "1.1. The first party intends to transfer money to people residing in areas outside of the control of the Government of Syria;",
+        "classification": "Non-standard",
+        "risk_flag": false,
+        "explanation": "This clause specifies a specific geographic location and political context, which may require additional due diligence and risk assessment."
+      },
+      {
+        "clause_text": "1.2. The second party has the proven capacity, experience and highest reasonable standard of diligence to facilitate the transfers.",
+        "classification": "Standard",
+        "risk_flag": false,
+        "explanation": "This clause outlines the second party's qualifications and capabilities, which is a standard provision in contracts."
+      },
+      {
+        "clause_text": "ARTICLE 2. Obligations of the first party",
+        "classification": "Standard",
+        "risk_flag": false,
+        "explanation": "This clause outlines the obligations of the first party, which is a standard provision in contracts."
+      },
+      {
+        "clause_text": "2.1 Apply the highest reasonable standard of diligence* to ensure that the money transferred under this agreeement is not transferred to any individual or entity listed as a Designated Terrorist;",
+        "classification": "Risky",
+        "risk_flag": true,
+        "explanation": "This clause involves anti-terrorism financing and sanctions compliance, which is a high-risk area that requires careful attention and due diligence."
+      },
+      {
+        "clause_text": "2.2 Coordinate what public statements / agree comms strategy will be made regarding the transfers that involve beneficiaries;",
+        "classification": "Non-standard",
+        "risk_flag": false,
+        "explanation": "This clause involves coordination of public statements and communications, which may require additional consideration of reputational risks and confidentiality."
+      },
+      {
+        "clause_text": "2.3 Inform the second party of the amount of money to be transfered to Syria at least 7 days before the due date of payment so that they can arrange the necessary liquidity;",
+        "classification": "Standard",
+        "risk_flag": false,
+        "explanation": "This clause outlines a standard notification provision to ensure the second party can arrange necessary liquidity."
+      },
+      {
+        "clause_text": "2.4 Inform the second party of the specific locations where the money is required, within a 6km radius of the most distantly located recipents, so that they can position agents within safe reach of the intended recipient;",
+        "classification": "Non-standard",
+        "risk_flag": false,
+        "explanation": "This clause involves specific geographic coordinates and logistics, which may require additional consideration of operational risks and security."
+      },
+      {
+        "clause_text": "2.5 Provide the second party with the full list of recipients 1 day before the due date of disbursement;",
+        "classification": "Standard",
+        "risk_flag": false,
+        "explanation": "This clause outlines a standard provision for providing recipient information to the second party."
+      },
+      {
+        "clause_text": "2.6 In a hawala transaction where no physical cash provided to the second party is taken cross-border, reimburse the same amount plus the agreed commission charge by bank transfer within no more than 3 days after the distribution;",
+        "classification": "Non-standard",
+        "risk_flag": false,
+        "explanation": "This clause involves a specific payment method and timeline, which may require additional consideration of financial risks and regulatory compliance."
+      },
+      {
+        "clause_text": "2.7 In a transaction where physical cash provided to the second party is taken cross-border: ensure bank notes are legal tender and undamaged.",
+        "classification": "Risky",
+        "risk_flag": true,
+        "explanation": "This clause involves the physical transfer of cash across borders, which is a high-risk activity that requires careful attention to anti-money laundering and regulatory compliance."
+      },
+      {
+        "clause_text": "ARTICLE 3. Obligations of the second party",
+        "classification": "Standard",
+        "risk_flag": false,
+        "explanation": "This clause outlines the obligations of the second party, which is a standard provision in contracts."
+      },
+      {
+        "clause_text": "3.1 Apply the highest reasonable standard of diligence to ensure that the money transferred under this agreeement is not transferred to any individual or entity listed as a Designated Terrorist;",
+        "classification": "Risky",
+        "risk_flag": true,
+        "explanation": "This clause involves anti-terrorism financing and sanctions compliance, which is a high-risk area that requires careful attention and due diligence."
+      },
+      {
+        "clause_text": "3.2 Provide first party’s representatives with Syrian Pounds (SYP), Turkish Liras (TL) or US Dollars (USD), as appropriate, within an agreed schedule per distribution area;",
+        "classification": "Non-standard",
+        "risk_flag": false,
+        "explanation": "This clause involves specific currency and logistics provisions, which may require additional consideration of operational risks and regulatory compliance."
+      },
+      {
+        "clause_text": "3.3 Use an exchange rate equal to or more competitive than the Money Changers in the black currency exchange market;",
+        "classification": "Risky",
+        "risk_flag": true,
+        "explanation": "This clause involves the use of unofficial exchange rates, which may be subject to regulatory risks and potential non-compliance with anti-money laundering laws."
+      },
+      {
+        "clause_text": "ARTICLE 4. Duration",
+        "classification": "Standard",
+        "risk_flag": false,
+        "explanation": "This clause outlines the duration of the contract, which is a standard provision in contracts."
+      },
+      {
+        "clause_text": "ARTICLE 5. Modification and Cancellation",
+        "classification": "Standard",
+        "risk_flag": false,
+        "explanation": "This clause outlines the provisions for modifying or canceling the contract, which is a standard provision in contracts."
+      },
+      {
+        "clause_text": "ARTICLE 6. Dispute Resolution",
+        "classification": "Standard",
+        "risk_flag": false,
+        "explanation": "This clause outlines the provisions for dispute resolution, which is a standard provision in contracts."
+      }
+    ]
+  },
+  "risk_assessment": {
+    "clauses": [
+      {
+        "clause_text": "ARTICLE 1. Objective of the Agreement",
+        "classification": "Standard",
+        "risk_score": 2,
+        "explanation": "This clause outlines the objective of the agreement, which is a standard provision in most contracts. The risk score is low as it does not introduce any unusual or risky terms."
+      },
+      {
+        "clause_text": "ARTICLE 2. Obligations of the first party",
+        "classification": "Non-standard",
+        "risk_score": 6,
+        "explanation": "This clause outlines the obligations of the first party, including ensuring that the money transferred is not transferred to any individual or entity listed as a Designated Terrorist. The risk score is moderate as it introduces some non-standard terms related to terrorism and money laundering."
+      },
+      {
+        "clause_text": "ARTICLE 3. Obligations of the second party",
+        "classification": "Non-standard",
+        "risk_score": 6,
+        "explanation": "This clause outlines the obligations of the second party, including applying the highest reasonable standard of diligence to ensure that the money transferred is not transferred to any individual or entity listed as a Designated Terrorist. The risk score is moderate as it introduces some non-standard terms related to terrorism and money laundering."
+      },
+      {
+        "clause_text": "ARTICLE 4. Duration",
+        "classification": "Standard",
+        "risk_score": 1,
+        "explanation": "This clause outlines the duration of the contract, which is a standard provision in most contracts. The risk score is low as it does not introduce any unusual or risky terms."
+      },
+      {
+        "clause_text": "ARTICLE 5. Modification and Cancellation",
+        "classification": "Standard",
+        "risk_score": 2,
+        "explanation": "This clause outlines the procedures for modifying or canceling the contract, which is a standard provision in most contracts. The risk score is low as it does not introduce any unusual or risky terms."
+      },
+      {
+        "clause_text": "ARTICLE 6. Dispute Resolution",
+        "classification": "Standard",
+        "risk_score": 2,
+        "explanation": "This clause outlines the procedures for resolving disputes, which is a standard provision in most contracts. The risk score is low as it does not introduce any unusual or risky terms."
+      },
+      {
+        "clause_text": "Know Your Supplier",
+        "classification": "Non-standard",
+        "risk_score": 8,
+        "explanation": "This clause introduces non-standard terms related to knowing the supplier, including their maturity, location, ownership, and control. The risk score is high as it introduces some risky terms related to money laundering and terrorist financing."
+      },
+      {
+        "clause_text": "Guide for how to interpret: ‘highest reasonable standard of diligence’",
+        "classification": "Non-standard",
+        "risk_score": 8,
+        "explanation": "This clause introduces non-standard terms related to the interpretation of the highest reasonable standard of diligence, including questions to guide the conversation with the agent. The risk score is high as it introduces some risky terms related to money laundering and terrorist financing."
+      }
+    ],
+    "overall_risk_score": 4.9
+  },
+  "summary": "* **Parties Involved and Contract Duration**: The contract is between an NGO/UN agency (the \"first party\") and a company/agent (the \"second party\"). The duration of the contract is not specified, as the section for the contract's validity period is left blank, indicating it is valid for a period of ______ months commencing from the signature date.\n* **Financial Terms and Payment Conditions**: The second party will facilitate money transfers from Turkey to Syria for humanitarian activities. Payment will be in USD or Euro, based on a pre-agreed exchange rate. The second party will charge a commission for each area: Sarmada (0.6%), another area (1.0%), and a third area (2.5%). The first party will reimburse the second party within 3 days after distribution in hawala transactions where no physical cash is provided.\n* **Primary Obligations of Each Party**: The first party must ensure that the money transferred is not given to designated terrorists, coordinate public statements, inform the second party of transfer amounts and locations, and provide the list of recipients. The second party must apply the highest reasonable standard of diligence to prevent transfers to terrorists, provide the first party's representatives with the required currency, transfer the exact amount of money to listed individuals, and inform the first party of any problems that may cause delays.\n* **Obligations and Deliverables**: The second party is responsible for providing suitable personnel, security, logistics, and communication arrangements to ensure secure and timely delivery of cash. They must also issue receipts to recipients and provide the first party with a full account of payments made, along with photographs of receipts and ID cards. The first party must ensure that bank notes are legal tender and undamaged and pre-agree on the maximum liability allowable in transactions involving physical cash.\n* **Termination and Special Clauses**: The contract can be amended only through mutual written consent. Either party can terminate the agreement with two weeks' written notice. In case of disputes, both parties will attempt to resolve them in a friendly manner through consultation and clear communication, and if necessary, will use a mutually agreed mediator on a cost-sharing basis. The contract also includes a \"Know Your Supplier\" section, emphasizing the importance of aid agencies holding sufficient information about their supplier to manage money laundering and terrorist financing risks effectively."
+}
