@@ -18,6 +18,10 @@ import os
 import sys
 import json
 from typing import Dict, List, Any
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
 
 # Import all analysis modules
 from modules.load import load_and_process_pdf
@@ -98,8 +102,8 @@ def main():
     """Main function to run the complete contract analysis pipeline."""
     print_section_header("CONTRACT ANALYSIS PIPELINE")
     
-    # Hardcoded file path
-    file_path = "D:\\myself\\optisol\\data\\SampleContract.pdf"
+    # Get file path from environment variable or use default
+    file_path = os.getenv("CONTRACT_FILE_PATH", "data/SampleContract.pdf")
     
     print(f"📁 Processing contract: {file_path}")
     print(f"🕒 Starting analysis at: {__import__('datetime').datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
